@@ -1,5 +1,7 @@
 (() => {
   const PDF_URL = './60-Sec-Video-Intro-SOP/CloudBlitz%20-%2060-Sec%20Candidate%20Video%20Intro%20SOP.pdf';
+  const DEMO_MP4 = './60-Sec-Video-Intro-SOP/CloudBlitz_DataGenAI_Aarav_Kulkarni_Pune_8MoIntern_DEMO.mp4';
+  const DEMO_POSTER = './60-Sec-Video-Intro-SOP/CloudBlitz_60Sec_Demo_Poster.jpg';
   const CHECK_KEY = 'cloudblitz-xdsaai-video-sop-checks-v1';
 
   const CHECKS = [
@@ -190,6 +192,24 @@ My Input: [Paste Resume Bullet Points] + [Target Role / JD] + [City & Notice Per
     return `
       <div class="k-grid-2">
         <div>
+          <div class="k-demo-card" id="sampleDemoCard">
+            <div class="k-demo-head">
+              <div>
+                <span class="eyebrow" style="color:#fdba74">WATCH REFERENCE MODEL · 57.5 SEC · 16:9 HD</span>
+                <h3>Sample AI-Guided 60-Sec Video Intro Demo</h3>
+                <small>Follows the exact 4-beat SOP formula (Hook → Stack+AI → Hybrid RAG Live Demo Peek → Close) with verified auto-captions.</small>
+              </div>
+              <a class="kit-btn sm" href="${DEMO_MP4}" download="CloudBlitz_DataGenAI_Aarav_Kulkarni_Pune_8MoIntern_DEMO.mp4">⬇ Download MP4 (3.8 MB)</a>
+            </div>
+            <video class="k-demo-player" controls playsinline preload="metadata" poster="${DEMO_POSTER}">
+              <source src="${DEMO_MP4}" type="video/mp4" />
+              Your browser does not support HTML5 video. <a href="${DEMO_MP4}">Download the sample MP4</a>.
+            </video>
+            <div class="k-demo-note">
+              <span><b>Training Reference Only:</b> Study the pacing, 16:9 framing &amp; captions — always record your own authentic camera take for real HR submissions.</span>
+            </div>
+          </div>
+
           <div class="k-card">
             <h3>60-Second Script Formula (~130–145 Words)</h3>
             <div class="k-timeline">
