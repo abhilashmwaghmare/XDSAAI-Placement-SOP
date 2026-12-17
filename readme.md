@@ -3,6 +3,8 @@
 A responsive, professionally organized reference library for XDSAAI placement readiness.
 
 ## Resources included
+- **60-Sec Candidate Video Intro SOP (`60-Sec-Video-Intro-SOP/` + `60-Sec-Video-Intro-SOP.html`)** — 8-page 2026 AI Candidate Edition PDF, Anti-Slop AI prompt, live 60s timer & 20 domain spoken scripts
+- **2026 ATS Resume Kit (`ATS-Resume-Kit/` + `ATS-Resume-Kit.html`)** — 26-page Candidate Edition Playbook (20 full sample resumes including 6–9 mo internship, lateral, Python FastAPI & Non-IT Career-Gap) + 10 editable single-column `.docx` templates
 - Introduction SOP
 - Sample introductions (fresher and experienced)
 - Resume preparation SOP
