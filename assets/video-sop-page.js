@@ -1,5 +1,6 @@
 (() => {
   const PDF_URL = './60-Sec-Video-Intro-SOP/CloudBlitz%20-%2060-Sec%20Candidate%20Video%20Intro%20SOP.pdf';
+  const GDRIVE_PDF_URL = './60-Sec-Video-Intro-SOP/CloudBlitz%20-%20Google%20Drive%20Video%20Upload%20%26%20Link%20Sharing%20SOP.pdf';
   const DEMO_MP4 = './60-Sec-Video-Intro-SOP/CloudBlitz_DataGenAI_Aarav_Kulkarni_Pune_8MoIntern_DEMO.mp4';
   const DEMO_POSTER = './60-Sec-Video-Intro-SOP/CloudBlitz_60Sec_Demo_Poster.jpg';
   const CHECK_KEY = 'cloudblitz-xdsaai-video-sop-checks-v1';
@@ -207,6 +208,7 @@ My Input: [Paste Resume Bullet Points] + [Target Role / JD] + [City & Notice Per
             </video>
             <div class="k-demo-note">
               <span><b>Training Reference Only:</b> Study the pacing, 16:9 framing &amp; captions — always record your own authentic camera take for real HR submissions.</span>
+              <a class="kit-btn sm primary" href="${GDRIVE_PDF_URL}" target="_blank" rel="noopener">☁ Google Drive Upload &amp; Sharing SOP (2p PDF) ↗</a>
             </div>
           </div>
 
@@ -364,7 +366,8 @@ My Input: [Paste Resume Bullet Points] + [Target Role / JD] + [City & Notice Per
           <p>Complete 8-page candidate guide covering studio 16:9 framing, the 2026 AI prep stack, our Anti-Slop script customizer prompt, anti-deepfake authenticity rules, and 20 ready-to-read spoken scripts across Data/Analytics/GenAI, Cloud/DevOps &amp; Full-Stack.</p>
           <div style="display:flex;flex-wrap:wrap;gap:10px;">
             <a class="kit-btn primary" href="${PDF_URL}" target="_blank" rel="noopener">↗ Open 8-Page PDF</a>
-            <a class="kit-btn" href="${PDF_URL}" download="CloudBlitz - 60-Sec Candidate Video Intro SOP.pdf">⬇ Download PDF</a>
+            <a class="kit-btn" href="${GDRIVE_PDF_URL}" target="_blank" rel="noopener">☁ Google Drive Sharing SOP (2p PDF)</a>
+            <a class="kit-btn" href="${PDF_URL}" download="CloudBlitz - 60-Sec Candidate Video Intro SOP.pdf">⬇ Download 8p PDF</a>
             <button class="kit-btn" onclick="vsSetTab('scripts')">▶ Browse 20 AI-Era Scripts &amp; Timer</button>
           </div>
         </div>
